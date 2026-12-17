@@ -2,6 +2,16 @@
 
 Developer building automation tools, mobile & web apps, browser extensions, and games — and contributing to open-source security & developer tooling.
 
+### Selected projects
+
+| Project | What you can do |
+| --- | --- |
+| [Apple Design Skill](https://github.com/iambatuw/apple-design-skill) | Build responsive storefronts with a coding agent and test glass controls and animated galleries. |
+| [SofraPlan](https://github.com/iambatuw/diet-app) | Plan a week of meals and groceries around a household budget in Türkiye. |
+| [Open Music](https://github.com/iambatuw/openmusic-android) | Listen to public Audius tracks on Android without ads or a sign-in. |
+| [ASCII Camera](https://github.com/iambatuw/ascii-camera) | Turn live webcam footage into color ASCII art with Python. |
+| [Tank Düellosu](https://github.com/iambatuw/tank-fight) | Play a Unity tank battle against a friend on the same computer or against the computer. |
+
 ### Languages & Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
