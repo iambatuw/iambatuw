@@ -14,11 +14,11 @@ Developer building automation tools, mobile & web apps, browser extensions, and 
 
 | Project | Stack | What you can do |
 | --- | --- | --- |
-| [**Apple Design Skill**](https://github.com/iambatuw/apple-design-skill) | `JavaScript` `CSS` | Build responsive storefronts with a coding agent and test glass controls and animated galleries. |
-| [**SofraPlan**](https://github.com/iambatuw/diet-app) | `Kotlin` `Android` | Plan a week of meals and groceries around a household budget in Türkiye. |
-| [**Open Music**](https://github.com/iambatuw/openmusic-android) | `Java` `Rust` | Listen to public Audius tracks on Android without ads or a sign-in. |
-| [**ASCII Camera**](https://github.com/iambatuw/ascii-camera) | `Python` `OpenCV` | Turn live webcam footage into color ASCII art with Python. |
-| [**Tank Düellosu**](https://github.com/iambatuw/tank-fight) | `C#` `Unity` | Play a Unity tank battle against a friend on the same computer or against the computer. |
+| [**Apple Design Skill**](https://github.com/iambatuw/apple-design-skill) | <code>JavaScript</code>,&nbsp;<code>CSS</code> | Build responsive storefronts with a coding agent and test glass controls and animated galleries. |
+| [**SofraPlan**](https://github.com/iambatuw/diet-app) | <code>Kotlin</code>,&nbsp;<code>Android</code> | Plan a week of meals and groceries around a household budget in Türkiye. |
+| [**Open Music**](https://github.com/iambatuw/openmusic-android) | <code>Java</code>,&nbsp;<code>Rust</code> | Listen to public Audius tracks on Android without ads or a sign-in. |
+| [**ASCII Camera**](https://github.com/iambatuw/ascii-camera) | <code>Python</code>,&nbsp;<code>OpenCV</code> | Turn live webcam footage into color ASCII art with Python. |
+| [**Tank Düellosu**](https://github.com/iambatuw/tank-fight) | <code>C#</code>,&nbsp;<code>Unity</code> | Play a Unity tank battle against a friend on the same computer or against the computer. |
 
 ### Languages & Tech Stack
 ![Python](https://img.shields.io/badge/Python-0284c7?style=flat-square&logo=python&logoColor=white)
