@@ -62,9 +62,9 @@ def fetch_contributions(username: str) -> list[dict[str, Any]] | None:
         return None
 
 
-def compute_streaks(days: list[dict[str, Any]]) -> tuple[int, str, int, str, set[str]]:
+def compute_streaks(days: list[dict[str, Any]]) -> tuple[int, str, int, str]:
     if not days:
-        return 0, "-", 0, "-", set()
+        return 0, "-", 0, "-"
 
     def fmt_range(a: str, b: str) -> str:
         da = dt.date.fromisoformat(a)
@@ -99,28 +99,14 @@ def compute_streaks(days: list[dict[str, Any]]) -> tuple[int, str, int, str, set
     longest = len(best_run)
     long_range = fmt_range(best_run[0], best_run[-1]) if best_run else "-"
     cur_range = fmt_range(start_d, end_d) if cur_streak > 0 else "no active streak"
-    return cur_streak, cur_range, longest, long_range, set(best_run)
+    return cur_streak, cur_range, longest, long_range
 
 
 def build_streak(days: list[dict[str, Any]], total: int, theme: dict[str, Any]) -> str:
     W, H = 900, 218
-    cur_streak, cur_range, longest, long_range, long_dates = compute_streaks(days)
+    cur_streak, cur_range, longest, long_range = compute_streaks(days)
 
-    css_lines = [
-        ".sq { animation: streakSq 14.0s ease-in-out infinite both; }",
-        "@keyframes streakSq {",
-        "  0% { opacity: 0.25; }",
-        "  10% { opacity: 1; }",
-        "  88% { opacity: 1; }",
-        "  95% { opacity: 0.35; }",
-        "  100% { opacity: 0.25; }",
-        "}",
-    ]
-    for i in range(24):
-        css_lines.append(f".d{i} {{ animation-delay: {i * 0.07:.2f}s; }}")
-    css_lines.append(f".mono {{ font-family: {FONT_MONO}; }}")
-    css_lines.append(f".sans {{ font-family: {FONT_SANS}; }}")
-    css = "\n".join(css_lines)
+    css = f".mono {{ font-family: {FONT_MONO}; }}\n.sans {{ font-family: {FONT_SANS}; }}"
 
     parts = [
         f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="10" fill="{theme["bg"]}" stroke="{theme["card_border"]}"/>',
@@ -159,17 +145,9 @@ def build_streak(days: list[dict[str, Any]], total: int, theme: dict[str, Any]) 
             fill = theme["levels"][lvl]
             px = gx0 + col * pitch
             py = gy0 + row * pitch
-            d_cls = f"d{min(23, col // 3)}"
-            if d["date"] in long_dates and lvl > 0:
-                parts.append(
-                    f'<rect x="{px:.1f}" y="{py:.1f}" width="{sq}" height="{sq}" rx="2" '
-                    f'fill="{fill}" stroke="{theme["text"]}" stroke-width="1.1" class="sq {d_cls}"/>'
-                )
-            else:
-                parts.append(
-                    f'<rect x="{px:.1f}" y="{py:.1f}" width="{sq}" height="{sq}" rx="2" '
-                    f'fill="{fill}" class="sq {d_cls}"/>'
-                )
+            parts.append(
+                f'<rect x="{px:.1f}" y="{py:.1f}" width="{sq}" height="{sq}" rx="2" fill="{fill}"/>'
+            )
 
     lx, ly = 528, 172
     parts.append(f'<text x="{lx - 8}" y="{ly + 8}" text-anchor="end" class="mono" font-size="10" fill="{theme["muted"]}">Less</text>')

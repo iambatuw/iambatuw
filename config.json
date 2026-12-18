@@ -7,8 +7,8 @@
       "text": "#f0f6fc",
       "muted": "#8fa3bf",
       "accent": "#38bdf8",
-      "accent_bright": "#7dd3fc",
-      "levels": ["#161b22", "#0c4a6e", "#0284c7", "#38bdf8", "#7dd3fc"]
+      "accent_bright": "#38bdf8",
+      "levels": ["#161b22", "#0c4a6e", "#0369a1", "#0ea5e9", "#38bdf8"]
     },
     "light": {
       "bg": "#ffffff",
@@ -17,7 +17,7 @@
       "muted": "#59636e",
       "accent": "#0284c7",
       "accent_bright": "#0ea5e9",
-      "levels": ["#ebedf0", "#bae6fd", "#7dd3fc", "#0ea5e9", "#0369a1"]
+      "levels": ["#ebedf0", "#bae6fd", "#38bdf8", "#0284c7", "#0369a1"]
     }
   }
 }

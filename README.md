@@ -1,7 +1,6 @@
 # Hi there, I'm Batuhan (`iambatuw`) 👋
 
-> [!NOTE]
-> Developer building automation tools, mobile & web apps, browser extensions, and games — and contributing to open-source security & developer tooling.
+Developer building automation tools, mobile & web apps, browser extensions, and games — and contributing to open-source security & developer tooling.
 
 <p align="center">
   <picture>
