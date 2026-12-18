@@ -194,9 +194,12 @@ def main() -> None:
     for mode, out_dir in [("dark", OUT_DARK), ("light", OUT_LIGHT)]:
         out_dir.mkdir(parents=True, exist_ok=True)
         svg = build_streak(days, total, cfg["theme"][mode])
-        (out_dir / "streak.svg").write_text(svg, encoding="utf-8")
+        (out_dir / "contributions.svg").write_text(svg, encoding="utf-8")
+        old_streak = out_dir / "streak.svg"
+        if old_streak.exists():
+            old_streak.unlink()
 
-    print(f"Generated dark & light streak.svg for @{cfg['username']} | total={total}")
+    print(f"Generated dark & light contributions.svg for @{cfg['username']} | total={total}")
 
 
 if __name__ == "__main__":
