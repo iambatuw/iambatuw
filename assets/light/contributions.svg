@@ -6,7 +6,7 @@
 <rect x="0.5" y="0.5" width="899" height="217" rx="10" fill="#ffffff" stroke="#d0d7de"/>
 <rect x="24" y="20" width="10" height="10" rx="2" fill="#0284c7"/>
 <text x="42" y="29" class="mono" font-size="14" font-weight="700" fill="#0ea5e9">contributions</text>
-<text x="876" y="29" text-anchor="end" class="mono" font-size="11.5" fill="#59636e">895 contributions in the last year</text>
+<text x="876" y="29" text-anchor="end" class="mono" font-size="11.5" fill="#59636e">911 contributions in the last year</text>
 <text x="24" y="87.4" class="mono" font-size="10.5" fill="#59636e">Mon</text>
 <text x="24" y="110.2" class="mono" font-size="10.5" fill="#59636e">Wed</text>
 <text x="24" y="133.0" class="mono" font-size="10.5" fill="#59636e">Fri</text>
@@ -387,7 +387,8 @@
 <rect x="637.4" y="113.6" width="9.4" height="9.4" rx="2" fill="#bae6fd"/>
 <rect x="637.4" y="125.0" width="9.4" height="9.4" rx="2" fill="#bae6fd"/>
 <rect x="637.4" y="136.4" width="9.4" height="9.4" rx="2" fill="#bae6fd"/>
-<rect x="648.8" y="68.0" width="9.4" height="9.4" rx="2" fill="#ebedf0"/>
+<rect x="648.8" y="68.0" width="9.4" height="9.4" rx="2" fill="#bae6fd"/>
+<rect x="648.8" y="79.4" width="9.4" height="9.4" rx="2" fill="#bae6fd"/>
 <text x="520" y="180" text-anchor="end" class="mono" font-size="10" fill="#59636e">Less</text>
 <rect x="528" y="172" width="9.5" height="9.5" rx="2" fill="#ebedf0"/>
 <rect x="541" y="172" width="9.5" height="9.5" rx="2" fill="#bae6fd"/>
@@ -396,10 +397,10 @@
 <rect x="580" y="172" width="9.5" height="9.5" rx="2" fill="#0369a1"/>
 <text x="597" y="180" class="mono" font-size="10" fill="#59636e">More</text>
 <line x1="680" y1="48" x2="680" y2="196" stroke="#d0d7de"/>
-<text x="702" y="78" class="mono" font-size="26" font-weight="800" fill="#0ea5e9">895</text>
+<text x="702" y="78" class="mono" font-size="26" font-weight="800" fill="#0ea5e9">911</text>
 <text x="702" y="96" class="sans" font-size="11.5" fill="#59636e">contributions this year</text>
-<text x="702" y="130" class="mono" font-size="19" font-weight="700" fill="#1f2328">4 days</text>
-<text x="702" y="147" class="sans" font-size="11" fill="#59636e">current streak · Dec 16 - 19</text>
+<text x="702" y="130" class="mono" font-size="19" font-weight="700" fill="#1f2328">6 days</text>
+<text x="702" y="147" class="sans" font-size="11" fill="#59636e">current streak · Dec 16 - 21</text>
 <text x="702" y="180" class="mono" font-size="19" font-weight="700" fill="#0284c7">6 days</text>
 <text x="702" y="197" class="sans" font-size="11" fill="#59636e">longest streak · Dec 09 - 14</text>
 </svg>
