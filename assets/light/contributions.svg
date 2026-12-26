@@ -393,6 +393,7 @@
 <rect x="648.8" y="102.2" width="9.4" height="9.4" rx="2" fill="#bae6fd"/>
 <rect x="648.8" y="113.6" width="9.4" height="9.4" rx="2" fill="#ebedf0"/>
 <rect x="648.8" y="125.0" width="9.4" height="9.4" rx="2" fill="#ebedf0"/>
+<rect x="648.8" y="136.4" width="9.4" height="9.4" rx="2" fill="#ebedf0"/>
 <text x="520" y="180" text-anchor="end" class="mono" font-size="10" fill="#59636e">Less</text>
 <rect x="528" y="172" width="9.5" height="9.5" rx="2" fill="#ebedf0"/>
 <rect x="541" y="172" width="9.5" height="9.5" rx="2" fill="#bae6fd"/>
